@@ -77,7 +77,7 @@ h1 em {
 
 .menu-item {
   display: grid;
-  grid-template-columns: 36px 1fr 22px;
+  grid-template-columns: 36px 1fr;
   align-items: center;
   gap: 18px;
   padding: 25px 0;
@@ -107,11 +107,6 @@ h1 em {
   transition: color 160ms ease;
 }
 
-.item-details a span {
-  padding-left: 3px;
-  color: var(--accent);
-}
-
 .item-details a:hover,
 .item-details a:focus-visible {
   color: var(--accent);
@@ -120,11 +115,6 @@ h1 em {
 .item-details a:focus-visible {
   outline: 2px solid #d7c6ab;
   outline-offset: 4px;
-}
-
-.item-sparkle {
-  color: #c9b18f;
-  font-size: 16px;
 }
 
 @media (max-width: 520px) {
