@@ -36,25 +36,6 @@ body {
   text-align: center;
 }
 
-.eyebrow {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 12px;
-  margin: 0 0 23px;
-  color: var(--accent);
-  font-size: 10px;
-  font-weight: 600;
-  letter-spacing: 0.22em;
-}
-
-.eyebrow span,
-.menu-footer span {
-  width: 25px;
-  height: 1px;
-  background: #d7c6ab;
-}
-
 h1,
 h2,
 p {
@@ -71,16 +52,8 @@ h1 {
 }
 
 h1 em {
-  color: var(--accent);
+  color: var(--ink);
   font-weight: 500;
-}
-
-.intro {
-  margin-bottom: 22px;
-  color: var(--muted);
-  font-family: "Playfair Display", Georgia, serif;
-  font-size: 16px;
-  font-style: italic;
 }
 
 .flourish {
@@ -152,22 +125,6 @@ h1 em {
 .item-sparkle {
   color: #c9b18f;
   font-size: 13px;
-}
-
-.menu-footer {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 13px;
-  margin-top: 29px;
-}
-
-.menu-footer p {
-  margin: 0;
-  color: var(--muted);
-  font-family: "Playfair Display", Georgia, serif;
-  font-size: 13px;
-  font-style: italic;
 }
 
 @media (max-width: 520px) {
